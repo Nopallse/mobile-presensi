@@ -14,6 +14,13 @@ subprojects {
     project.buildDir = "${rootProject.buildDir}/${project.name}"
 }
 subprojects {
+    afterEvaluate { project ->
+        if (project.hasProperty('android') && project.android.namespace == null) {
+            project.android.namespace = project.group.toString()
+        }
+    }
+}
+subprojects {
     project.evaluationDependsOn(":app")
 }
 

@@ -11,7 +11,7 @@ plugins {
 android {
     namespace = "com.example.absensi_app"
     compileSdk = flutter.compileSdkVersion
-    ndkVersion "29.0.13113456"
+    ndkVersion = flutter.ndkVersion
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_1_8
@@ -26,7 +26,7 @@ android {
 
     defaultConfig {
         applicationId = "com.example.absensi_app"
-        minSdk = flutter.minSdkVersion
+        minSdk = 23
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
