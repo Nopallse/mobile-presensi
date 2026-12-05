@@ -1,6 +1,6 @@
 class ApiEndpoints {
   // Base URL
-  static const String baseUrl = "https://probable-grouse-firstly.ngrok-free.app";
+  static const String baseUrl = "https://api-absensi.onrender.com/api";
 
   // Auth endpoints
   static const String login = "/auth/login";
